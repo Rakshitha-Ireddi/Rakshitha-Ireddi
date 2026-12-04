@@ -1,5 +1,7 @@
 ## Rakshitha Ireddi
 
+<div align="justify">
+
 Software Development Engineer I at Amazon (IN Payments, KYC), previously at Barclays
 (Risk Decisioning Services). I work on agentic AI systems in production and collaborate
 on research in vision-language models, medical imaging, and low-resource language AI
@@ -9,31 +11,49 @@ B.Tech in Computer Science & Engineering from VIT-AP (Gold Medalist, CGPA 9.36/1
 
 ### Work experience
 
-**Amazon — IN Payments, KYC** · Software Development Engineer I · Sep 2026 – Present
+**Amazon, IN Payments, KYC** · Software Development Engineer I · Sep 2026 – Present
 - While working on UK Share Code and US Government ID support (enabling UK right-to-work
   and US identity verification), I kept running into the same friction: finding the
   right KYC API and manually pulling information across services. I raised this with my
   team, and when I learned no existing tool solved it, I took ownership of developing
-  **KYCbot**, an MCP-based agentic assistant — building the integration layer connecting
+  **KYCbot**, an MCP-based agentic assistant, building the integration layer connecting
   LLM orchestration with KYC service tools for context-aware tool discovery, dynamic
   invocation, and information retrieval across KYC workflows. Originally built for KYC,
   it has since expanded across payment domains.
 
-**Barclays — Risk Decisioning Services** · Software Engineer · Jul 2025 – Sep 2026
+**Barclays, Risk Decisioning Services** · Software Engineer · Jul 2025 – Sep 2026
 - Worked on large-scale financial decisioning systems, including credit strategies
   supporting platforms serving approximately eight million UK credit-card customers.
   Many of the underlying SAS workflows had evolved over nearly three decades, making
-  them increasingly difficult to modernize — I took ownership of modernizing these
-  legacy credit decisioning systems, contributing to the transition of more than 15
+  them increasingly difficult to modernize. I took ownership of modernizing these legacy
+  credit decisioning systems, contributing to the transition of more than 15
   customer-facing services from Triad to PCSM and improving their maintainability and
   continuity. This work was recognized with the Barclays Group CEO Award. I also
   contributed to stabilizing a portfolio exposure event involving £40 million, an
   experience that showed me directly how the reliability of underlying systems affects
   financial outcomes.
 
-**Barclays — Software Developer Intern** · Jun 2024 – Jul 2024
-- Built reusable Python/Kedro pipelines for Risk, Finance, and Treasury, cutting a
-  data-loading job from over 2 hours to under 2 minutes.
+**Barclays, Software Developer Intern** · Jun 2024 – Jul 2024
+- Worked with the Risk, Finance and Treasury team to migrate legacy JavaScript-based
+  data-processing jobs into modular Python pipelines using Kedro. I converted and
+  documented 7+ CONTAX scheduled jobs covering data loading, FX, adjustments, mappings,
+  and journal extraction, mapping each piece of JavaScript logic to its Python
+  equivalent and validating the output against the original system. One of my scripts
+  for the Fiscus application was taking over 2 hours to populate a table, so I rewrote
+  it to use bulk database inserts, bringing that down to under 2 minutes. I also
+  converted the BCE Encumbrance and Onecert jobs into the Kedro framework, tested the
+  integrated pipelines end to end, and presented my work to my team, my People Leader,
+  and the Functions Head at the end of the internship.
+
+### Research collaborations
+
+| | |
+|---|---|
+| **Stanford University, MS&E** | Investigating reliability of LLMs in normative decision analysis with Prof. Ross Shachter; improved strict solver accuracy from 39% to 82% across 7 models and 4 providers. |
+| **Harvard Medical School / MGH** | Unpaired 3D brain MRI synthesis and segmentation under Dr. Xiangrui (Taylor) Zeng; improved labeled tissue coverage from 13% to 23% and synthesis SSIM from 0.611 to 0.770. |
+| **Carnegie Mellon University, Prof. Min Xu's Lab** | Co-developed MIRA, a mirror-image reasoning benchmark for VLMs (CVPR 2026 MMRAgI Workshop poster); developed SR-LoRA for multi-concept image generation (submitted ICLR 2027). |
+| **CMU-Africa, Low-Resource Language AI** | Built KinyaEmbed and TabuLM for Kinyarwanda with Pierre Ntakirutimana; KinyaEmbed outperforms OpenAI text-embedding-3-large by 41% on SemRel2024-rw. |
+| **VIT-AP University** | Undergraduate research on solar power forecasting (R² = 0.947, IEEE CSITSS 2023) under Prof. Siddique Ibrahim S P. |
 
 ### Publications
 
@@ -47,17 +67,6 @@ Models (MIRA)](https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DUyzF4ND
 CVPR 2026 Workshop on Multimodal Reasoning and Agentic Intelligence (MMRAgI)
 Benchmark evaluating mirror-image reasoning in 11 vision-language models, co-developed
 with Carnegie Mellon University.
-
-**Resolving Spatial and Semantic Conflicts in Multi-LoRA Composition via Softmax Routing
-and Cross-Adapter Attention Conditioning (SR-LoRA)** · Submitted, ICLR 2027
-Multi-concept image generation method improving subject identity consistency by 9.1%
-over FreeFuse.
-
-**How Large Language Models Can Autonomously Perform Decision Analysis: Where the
-Boundary Lies, on a Classical Influence Diagram** · Submitted, arXiv (with Stanford
-MS&E)
-Shows delegating computational reasoning to code improves strict solver accuracy from
-39% to 82%.
 
 **[TabuLM: Morphology-Aware Tabular Pre-training for Low-Resource
 Languages](https://arxiv.org/abs/2608.26923)** · arXiv:2608.26923
@@ -93,20 +102,21 @@ Management](https://books.google.co.in/books?hl=en&lr=&id=xd0FEQAAQBAJ&oi=fnd&pg
 · IGI Global Scientific Publishing
 With Dr. S.P. Siddique Ibrahim and team (VIT-AP).
 
-**Research Acknowledgment — AICO: Feature Significance Tests for Supervised Learning** ·
+**AICO: Feature Significance Tests for Supervised Learning (Research Acknowledgment)** ·
 PNAS 2026
 Acknowledged by Prof. Kay Giesecke (Stanford) and Chartsiri Jirachotkulthorn for comments
 on feature significance testing for supervised learning.
 
-### Research collaborations
+**Resolving Spatial and Semantic Conflicts in Multi-LoRA Composition via Softmax Routing
+and Cross-Adapter Attention Conditioning (SR-LoRA)** · Submitted, ICLR 2027
+Multi-concept image generation method improving subject identity consistency by 9.1%
+over FreeFuse.
 
-| | |
-|---|---|
-| **Stanford University, MS&E** | Investigating reliability of LLMs in normative decision analysis with Prof. Ross Shachter; improved strict solver accuracy from 39% to 82% across 7 models and 4 providers. |
-| **Harvard Medical School / MGH** | Unpaired 3D brain MRI synthesis and segmentation under Dr. Xiangrui (Taylor) Zeng; improved labeled tissue coverage from 13% to 23% and synthesis SSIM from 0.611 to 0.770. |
-| **Carnegie Mellon University, Prof. Min Xu's Lab** | Co-developed MIRA, a mirror-image reasoning benchmark for VLMs (CVPR 2026 MMRAgI Workshop poster); developed SR-LoRA for multi-concept image generation (submitted ICLR 2027). |
-| **CMU-Africa, Low-Resource Language AI** | Built KinyaEmbed and TabuLM for Kinyarwanda with Pierre Ntakirutimana; KinyaEmbed outperforms OpenAI text-embedding-3-large by 41% on SemRel2024-rw. |
-| **VIT-AP University** | Undergraduate research on solar power forecasting (R² = 0.947, IEEE CSITSS 2023) under Prof. Siddique Ibrahim S P. |
+**How Large Language Models Can Autonomously Perform Decision Analysis: Where the
+Boundary Lies, on a Classical Influence Diagram** · Submitted, arXiv (with Stanford
+MS&E)
+Shows delegating computational reasoning to code improves strict solver accuracy from
+39% to 82%.
 
 ### Selected projects
 
@@ -124,3 +134,5 @@ Predictive adaptive cruise-control system using camera, radar, GPS, and weather 
 fusion with ML-based hazard assessment.
 
 📫 rakshithaireddi26@gmail.com
+
+</div>
