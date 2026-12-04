@@ -7,6 +7,34 @@ with teams at Stanford, Harvard Medical School / MGH, and Carnegie Mellon Univer
 
 B.Tech in Computer Science & Engineering from VIT-AP (Gold Medalist, CGPA 9.36/10).
 
+### Work experience
+
+**Amazon — IN Payments, KYC** · Software Development Engineer I · Sep 2026 – Present
+- While working on UK Share Code and US Government ID support (enabling UK right-to-work
+  and US identity verification), I kept running into the same friction: finding the
+  right KYC API and manually pulling information across services. I raised this with my
+  team, and when I learned no existing tool solved it, I took ownership of developing
+  **KYCbot**, an MCP-based agentic assistant — building the integration layer connecting
+  LLM orchestration with KYC service tools for context-aware tool discovery, dynamic
+  invocation, and information retrieval across KYC workflows. Originally built for KYC,
+  it has since expanded across payment domains.
+
+**Barclays — Risk Decisioning Services** · Software Engineer · Jul 2025 – Sep 2026
+- Worked on large-scale financial decisioning systems, including credit strategies
+  supporting platforms serving approximately eight million UK credit-card customers.
+  Many of the underlying SAS workflows had evolved over nearly three decades, making
+  them increasingly difficult to modernize — I took ownership of modernizing these
+  legacy credit decisioning systems, contributing to the transition of more than 15
+  customer-facing services from Triad to PCSM and improving their maintainability and
+  continuity. This work was recognized with the Barclays Group CEO Award. I also
+  contributed to stabilizing a portfolio exposure event involving £40 million, an
+  experience that showed me directly how the reliability of underlying systems affects
+  financial outcomes.
+
+**Barclays — Software Developer Intern** · Jun 2024 – Jul 2024
+- Built reusable Python/Kedro pipelines for Risk, Finance, and Treasury, cutting a
+  data-loading job from over 2 hours to under 2 minutes.
+
 ### Publications
 
 **[Massive Video Embedding Benchmark (MVEB)](https://arxiv.org/pdf/2606.14958)** ·
@@ -22,31 +50,29 @@ with Carnegie Mellon University.
 
 **Resolving Spatial and Semantic Conflicts in Multi-LoRA Composition via Softmax Routing
 and Cross-Adapter Attention Conditioning (SR-LoRA)** · Submitted, ICLR 2027
-First author. Multi-concept image generation method improving subject identity
-consistency by 9.1% over FreeFuse.
+Multi-concept image generation method improving subject identity consistency by 9.1%
+over FreeFuse.
 
 **How Large Language Models Can Autonomously Perform Decision Analysis: Where the
 Boundary Lies, on a Classical Influence Diagram** · Submitted, arXiv (with Stanford
 MS&E)
-First author. Shows delegating computational reasoning to code improves strict solver
-accuracy from 39% to 82%.
+Shows delegating computational reasoning to code improves strict solver accuracy from
+39% to 82%.
 
 **[TabuLM: Morphology-Aware Tabular Pre-training for Low-Resource
 Languages](https://arxiv.org/abs/2608.26923)** · arXiv:2608.26923
-First author. Morphology-aware tabular language model for Kinyarwanda.
+Morphology-aware tabular language model for Kinyarwanda.
 
 **[KinyaEmbed: Contrastive Sentence Embeddings for Kinyarwanda via Multi-Stage
 Curriculum Training](https://arxiv.org/abs/2608.26941)** · arXiv:2608.26941
-First author. Outperforms OpenAI text-embedding-3-large by 41% on SemRel2024-rw.
+Outperforms OpenAI text-embedding-3-large by 41% on SemRel2024-rw.
 
 **[Comparative Analysis of Machine Learning Algorithms for Cervical Cancer
 Prediction](https://books.google.co.in/books?hl=en&lr=&id=_JrqEAAAQBAJ&oi=fnd&pg=PA161)**
 · ICACECS 2023
-First author.
 
 **[Anime Visage: Revealing Ingenuity with GAN-Assisted Character
 Development](https://ieeexplore.ieee.org/abstract/document/10612511)** · ICOECA 2024
-First author.
 
 **EdgeMedBench: Benchmarking Small Language Models for Medical Question Answering** ·
 IC4AI 2026
@@ -82,22 +108,14 @@ on feature significance testing for supervised learning.
 | **CMU-Africa, Low-Resource Language AI** | Built KinyaEmbed and TabuLM for Kinyarwanda with Pierre Ntakirutimana; KinyaEmbed outperforms OpenAI text-embedding-3-large by 41% on SemRel2024-rw. |
 | **VIT-AP University** | Undergraduate research on solar power forecasting (R² = 0.947, IEEE CSITSS 2023) under Prof. Siddique Ibrahim S P. |
 
-### Industry experience
-
-| | |
-|---|---|
-| **Amazon — IN Payments, KYC** | Software Development Engineer I; built KYCbot, an MCP-based agentic AI assistant, and hardened KYC infrastructure across AWS environments. |
-| **Barclays — Risk Decisioning Services** | Software Engineer; led migration of 15+ credit decisioning services from Triad to PCSM and a Java 8 → 21 modernization effort. |
-| **Barclays — Software Developer Intern** | Built Python/Kedro data pipelines for Risk, Finance, and Treasury, cutting a data-loading job from over 2 hours to under 2 minutes. |
-
 ### Selected projects
 
 | | |
 |---|---|
-| **UniInfer** | Request-adaptive inference budgets for vision-language models; 6–9 percentage-point gains over static KV-cache allocation across 450 requests. |
-| **LapisLLM** | Self-hosted distributed LLM inference platform pooling heterogeneous GPU/Apple Silicon hardware behind an OpenAI-compatible API; 90 tok/s on an 8× RTX 3090 server. |
-| **DataPulse** | Real-time customer analytics and recommendation engine on Kafka + Spark Structured Streaming; 0.215 Precision@10, 2.8× over the popularity baseline. |
-| **InsightAI** | Agentic enterprise knowledge assistant with hybrid RAG retrieval and retrieval-time RBAC; 100% context recall in local evaluation. |
+| **[UniInfer](https://github.com/Rakshitha-Ireddi/UniInfer)** | Request-adaptive inference budgets for vision-language models; 6–9 percentage-point gains over static KV-cache allocation across 450 requests. |
+| **[LapisLLM](https://github.com/Rakshitha-Ireddi/lapis-llm)** | Self-hosted distributed LLM inference platform pooling heterogeneous GPU/Apple Silicon hardware behind an OpenAI-compatible API; 90 tok/s on an 8× RTX 3090 server. |
+| **[DataPulse](https://github.com/Rakshitha-Ireddi/DataPulse)** | Real-time customer analytics and recommendation engine on Kafka + Spark Structured Streaming; 0.215 Precision@10, 2.8× over the popularity baseline. |
+| **[InsightAI](https://github.com/Rakshitha-Ireddi/InsightAI)** | Agentic enterprise knowledge assistant with hybrid RAG retrieval and retrieval-time RBAC; 100% context recall in local evaluation. |
 
 ### Patent
 
