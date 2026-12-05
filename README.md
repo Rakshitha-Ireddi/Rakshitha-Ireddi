@@ -133,6 +133,11 @@ Shows delegating computational reasoning to code improves strict solver accuracy
 Predictive adaptive cruise-control system using camera, radar, GPS, and weather sensor
 fusion with ML-based hazard assessment.
 
+### Links
+
+- LinkedIn: https://www.linkedin.com/in/ireddi-rakshitha
+- Google Scholar: https://scholar.google.com/citations?user=IzkudxkAAAAJ&hl=en
+
 📫 rakshithaireddi26@gmail.com
 
 </div>
